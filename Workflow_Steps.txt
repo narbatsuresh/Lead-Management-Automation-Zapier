@@ -1,0 +1,9 @@
+# Workflow Diagram (Textual Representation)
+
+User submits Google Form
+        ↓
+Zapier Trigger: New Form Response
+        ↓
+Action 1: Store lead data in Google Sheets
+        ↓
+Action 2: Send confirmation email via Gmail
